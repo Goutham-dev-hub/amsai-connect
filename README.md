@@ -1,8 +1,26 @@
-# Welcome to your amsai connect
+# Amsai Connect
 
-## Project info
+Amsai Connect is a modern React + TypeScript application for tracking and managing initiatives, sub-initiatives, and dashboard-driven workflows in a single, streamlined experience. The app includes secure Microsoft authentication, a polished UI, and navigation designed to help users move quickly between high-level plans and detailed views.
 
-**URL**: https://lovable.dev/projects/266c39d4-6f4b-416c-b8c7-433af573cac3
+## Project overview
+
+- Live project: https://lovable.dev/projects/266c39d4-6f4b-416c-b8c7-433af573cac3
+- Frontend: React, TypeScript, Vite
+- UI: shadcn-ui, Tailwind CSS
+- Authentication: Microsoft Authentication Library (MSAL)
+
+## Local development
+
+Requirements: Node.js 18+ and npm.
+
+```bash
+git clone <YOUR_GIT_URL>
+cd amsai-connect
+npm install
+npm run dev
+```
+
+After the dev server starts, open the local Vite URL shown in the terminal to view the app.
 
 ## How can I edit this code?
 
